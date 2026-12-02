@@ -5,7 +5,7 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-02T03:00:07.076Z",
+  "fetchedAt": "2026-12-02T05:09:40.003Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
@@ -81,31 +81,31 @@
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612021050",
+    "id": "RC-202612021300",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-02T02:50:00.000Z",
-    "generatedAt": "2026-12-02T02:55:49.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/42e16a3f976c/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-02T05:00:00.000Z",
+    "generatedAt": "2026-12-02T05:05:22.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/9d43641d697c/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-02T02:59:34.794Z"
+      "updatedAt": "2026-12-02T05:09:07.381Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-02T02:59:34.885Z"
+      "updatedAt": "2026-12-02T05:09:07.334Z"
     },
     "weather": {
       "ok": false,
-      "updatedAt": "2026-12-02T03:00:07.076Z",
+      "updatedAt": "2026-12-02T05:09:40.003Z",
       "error": "fetch failed"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-02T02:59:34.460Z"
+      "updatedAt": "2026-12-02T05:09:07.119Z"
     }
   },
   "sources": [
