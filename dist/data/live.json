@@ -5,24 +5,24 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-02T10:15:59.963Z",
+  "fetchedAt": "2026-12-02T12:35:46.844Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
   "weather": {
-    "observedAt": "2026-12-02T18:15+08:00",
+    "observedAt": "2026-12-02T20:30+08:00",
     "current": {
-      "time": "2026-12-02T18:15",
+      "time": "2026-12-02T20:30",
       "interval": 900,
-      "temperature_2m": 20.1,
-      "relative_humidity_2m": 74,
+      "temperature_2m": 19.2,
+      "relative_humidity_2m": 72,
       "precipitation": 0,
       "rain": 0,
       "weather_code": 2,
-      "cloud_cover": 68,
-      "wind_speed_10m": 7.2,
-      "wind_direction_10m": 193,
-      "wind_gusts_10m": 14.4
+      "cloud_cover": 55,
+      "wind_speed_10m": 5.4,
+      "wind_direction_10m": 214,
+      "wind_gusts_10m": 11.9
     },
     "units": {
       "time": "iso8601",
@@ -38,16 +38,6 @@
       "wind_gusts_10m": "km/h"
     },
     "recentPrecipitation": [
-      {
-        "time": "2026-12-02T05:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
-      },
-      {
-        "time": "2026-12-02T06:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
-      },
       {
         "time": "2026-12-02T07:00+08:00",
         "precipitationMm": 0,
@@ -67,6 +57,16 @@
         "time": "2026-12-02T10:00+08:00",
         "precipitationMm": 0,
         "probabilityPercent": 0
+      },
+      {
+        "time": "2026-12-02T11:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 0
+      },
+      {
+        "time": "2026-12-02T12:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 1
       }
     ],
     "rainCore": {
@@ -81,30 +81,30 @@
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612021810",
+    "id": "RC-202612022030",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-02T10:10:00.000Z",
-    "generatedAt": "2026-12-02T10:15:22.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/6b72194acf97/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-02T12:30:00.000Z",
+    "generatedAt": "2026-12-02T12:35:35.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/be623d89cb3c/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-02T10:15:59.963Z"
+      "updatedAt": "2026-12-02T12:35:46.844Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-02T10:15:59.710Z"
+      "updatedAt": "2026-12-02T12:35:46.681Z"
     },
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-02T10:15:58.847Z"
+      "updatedAt": "2026-12-02T12:35:45.755Z"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-02T10:15:59.335Z"
+      "updatedAt": "2026-12-02T12:35:46.113Z"
     }
   },
   "sources": [
