@@ -5,23 +5,23 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-05T04:46:23.421Z",
+  "fetchedAt": "2026-12-05T05:46:07.178Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
   "weather": {
-    "observedAt": "2026-12-05T12:45+08:00",
+    "observedAt": "2026-12-05T13:45+08:00",
     "current": {
-      "time": "2026-12-05T12:45",
+      "time": "2026-12-05T13:45",
       "interval": 900,
-      "temperature_2m": 25.4,
-      "relative_humidity_2m": 64,
-      "precipitation": 0,
-      "rain": 0,
-      "weather_code": 1,
-      "cloud_cover": 46,
-      "wind_speed_10m": 16,
-      "wind_direction_10m": 180,
+      "temperature_2m": 25.7,
+      "relative_humidity_2m": 65,
+      "precipitation": 0.03,
+      "rain": 0.03,
+      "weather_code": 51,
+      "cloud_cover": 45,
+      "wind_speed_10m": 14.9,
+      "wind_direction_10m": 179,
       "wind_gusts_10m": 38.9
     },
     "units": {
@@ -38,11 +38,6 @@
       "wind_gusts_10m": "km/h"
     },
     "recentPrecipitation": [
-      {
-        "time": "2026-12-04T23:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 2
-      },
       {
         "time": "2026-12-05T00:00+08:00",
         "precipitationMm": 0,
@@ -67,43 +62,48 @@
         "time": "2026-12-05T04:00+08:00",
         "precipitationMm": 0,
         "probabilityPercent": 10
+      },
+      {
+        "time": "2026-12-05T05:00+08:00",
+        "precipitationMm": 0.1,
+        "probabilityPercent": 18
       }
     ],
     "rainCore": {
-      "locationName": "上海东南部",
-      "latitude": 30.98,
-      "longitude": 121.76,
-      "precipitationRateMmH": 0.5,
+      "locationName": "上海中心城区",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "precipitationRateMmH": 0.1,
       "intensity": "小雨",
       "method": "Open-Meteo 九点格点估算；移动方向仅作趋势参考"
     },
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612051240",
+    "id": "RC-202612051340",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-05T04:40:00.000Z",
-    "generatedAt": "2026-12-05T04:45:20.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/f97aa11a3ae2/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-05T05:40:00.000Z",
+    "generatedAt": "2026-12-05T05:45:28.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/0fedd9e9e7dc/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-05T04:46:23.421Z"
+      "updatedAt": "2026-12-05T05:46:07.178Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-05T04:46:23.361Z"
+      "updatedAt": "2026-12-05T05:46:06.452Z"
     },
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-05T04:46:22.339Z"
+      "updatedAt": "2026-12-05T05:46:05.980Z"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-05T04:46:23.148Z"
+      "updatedAt": "2026-12-05T05:46:05.976Z"
     }
   },
   "sources": [
