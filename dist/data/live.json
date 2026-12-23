@@ -5,24 +5,24 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-23T09:51:04.017Z",
+  "fetchedAt": "2026-12-23T16:59:32.953Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
   "weather": {
-    "observedAt": "2026-12-23T17:45+08:00",
+    "observedAt": "2026-12-24T00:45+08:00",
     "current": {
-      "time": "2026-12-23T17:45",
+      "time": "2026-12-24T00:45",
       "interval": 900,
-      "temperature_2m": 8.3,
-      "relative_humidity_2m": 90,
+      "temperature_2m": 6.1,
+      "relative_humidity_2m": 88,
       "precipitation": 0,
       "rain": 0,
-      "weather_code": 3,
-      "cloud_cover": 100,
-      "wind_speed_10m": 9.8,
-      "wind_direction_10m": 337,
-      "wind_gusts_10m": 21.2
+      "weather_code": 1,
+      "cloud_cover": 44,
+      "wind_speed_10m": 6.6,
+      "wind_direction_10m": 291,
+      "wind_gusts_10m": 15.5
     },
     "units": {
       "time": "iso8601",
@@ -39,71 +39,72 @@
     },
     "recentPrecipitation": [
       {
-        "time": "2026-12-23T04:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-23T11:00+08:00",
+        "precipitationMm": 0.3,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-23T05:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 4
-      },
-      {
-        "time": "2026-12-23T06:00+08:00",
+        "time": "2026-12-23T12:00+08:00",
         "precipitationMm": 0.1,
-        "probabilityPercent": 25
+        "probabilityPercent": 96
       },
       {
-        "time": "2026-12-23T07:00+08:00",
-        "precipitationMm": 0.2,
-        "probabilityPercent": 54
-      },
-      {
-        "time": "2026-12-23T08:00+08:00",
-        "precipitationMm": 0.1,
-        "probabilityPercent": 76
-      },
-      {
-        "time": "2026-12-23T09:00+08:00",
+        "time": "2026-12-23T13:00+08:00",
         "precipitationMm": 0.2,
         "probabilityPercent": 86
+      },
+      {
+        "time": "2026-12-23T14:00+08:00",
+        "precipitationMm": 0.3,
+        "probabilityPercent": 75
+      },
+      {
+        "time": "2026-12-23T15:00+08:00",
+        "precipitationMm": 0.1,
+        "probabilityPercent": 65
+      },
+      {
+        "time": "2026-12-23T16:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 53
       }
     ],
     "rainCore": {
-      "locationName": "上海北部",
-      "latitude": 31.55,
-      "longitude": 121.47,
-      "precipitationRateMmH": 0.1,
-      "intensity": "小雨",
+      "locationName": "上海全市暂无明显降雨核心",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "precipitationRateMmH": 0,
+      "intensity": "无明显降雨",
+      "movementDirection": "无明显移动",
       "method": "Open-Meteo 九点格点估算；移动方向仅作趋势参考"
     },
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612231750",
+    "id": "RC-202612240050",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-23T09:50:00.000Z",
-    "generatedAt": "2026-12-23T09:50:55.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/f8c60da394e0/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-23T16:50:00.000Z",
+    "generatedAt": "2026-12-23T16:55:31.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/e3c9ce12da6b/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-23T09:51:03.541Z"
+      "updatedAt": "2026-12-23T16:59:32.953Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-23T09:51:04.017Z"
+      "updatedAt": "2026-12-23T16:59:32.853Z"
     },
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-23T09:51:03.064Z"
+      "updatedAt": "2026-12-23T16:59:31.948Z"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-23T09:51:03.540Z"
+      "updatedAt": "2026-12-23T16:59:32.473Z"
     }
   },
   "sources": [
