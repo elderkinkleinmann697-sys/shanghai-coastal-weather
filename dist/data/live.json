@@ -5,24 +5,24 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-24T09:18:56.326Z",
+  "fetchedAt": "2026-12-24T16:41:04.618Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
   "weather": {
-    "observedAt": "2026-12-24T17:15+08:00",
+    "observedAt": "2026-12-25T00:30+08:00",
     "current": {
-      "time": "2026-12-24T17:15",
+      "time": "2026-12-25T00:30",
       "interval": 900,
-      "temperature_2m": 8.6,
-      "relative_humidity_2m": 98,
-      "precipitation": 0.03,
-      "rain": 0.03,
+      "temperature_2m": 7.6,
+      "relative_humidity_2m": 97,
+      "precipitation": 0.1,
+      "rain": 0.1,
       "weather_code": 51,
       "cloud_cover": 100,
-      "wind_speed_10m": 10.1,
-      "wind_direction_10m": 282,
-      "wind_gusts_10m": 20.5
+      "wind_speed_10m": 15,
+      "wind_direction_10m": 310,
+      "wind_gusts_10m": 31.7
     },
     "units": {
       "time": "iso8601",
@@ -39,71 +39,71 @@
     },
     "recentPrecipitation": [
       {
-        "time": "2026-12-24T04:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-24T11:00+08:00",
+        "precipitationMm": 1.2,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-24T05:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-24T12:00+08:00",
+        "precipitationMm": 0.7,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-24T06:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-24T13:00+08:00",
+        "precipitationMm": 0.7,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-24T07:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-24T14:00+08:00",
+        "precipitationMm": 0.6,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-24T08:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 6
+        "time": "2026-12-24T15:00+08:00",
+        "precipitationMm": 0.6,
+        "probabilityPercent": 100
       },
       {
-        "time": "2026-12-24T09:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 31
+        "time": "2026-12-24T16:00+08:00",
+        "precipitationMm": 0.2,
+        "probabilityPercent": 100
       }
     ],
     "rainCore": {
-      "locationName": "上海中心城区",
-      "latitude": 31.2304,
-      "longitude": 121.4737,
-      "precipitationRateMmH": 0.1,
+      "locationName": "上海西北部",
+      "latitude": 31.5,
+      "longitude": 121.18,
+      "precipitationRateMmH": 0.8,
       "intensity": "小雨",
       "method": "Open-Meteo 九点格点估算；移动方向仅作趋势参考"
     },
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612241710",
+    "id": "RC-202612250040",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-24T09:10:00.000Z",
-    "generatedAt": "2026-12-24T09:15:29.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/6419dd92a59e/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-24T16:40:00.000Z",
+    "generatedAt": "2026-12-24T16:40:31.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/e84b14bf843f/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-24T09:18:55.895Z"
+      "updatedAt": "2026-12-24T16:41:04.537Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-24T09:18:56.326Z"
+      "updatedAt": "2026-12-24T16:41:04.618Z"
     },
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-24T09:18:55.359Z"
+      "updatedAt": "2026-12-24T16:41:03.714Z"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-24T09:18:55.645Z"
+      "updatedAt": "2026-12-24T16:41:04.326Z"
     }
   },
   "sources": [
