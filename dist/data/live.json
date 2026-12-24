@@ -5,24 +5,24 @@
     "latitude": 31.2304,
     "longitude": 121.4737
   },
-  "fetchedAt": "2026-12-23T21:54:56.175Z",
+  "fetchedAt": "2026-12-24T02:30:46.533Z",
   "refreshIntervalMinutes": 15,
   "warnings": [],
   "typhoons": [],
   "weather": {
-    "observedAt": "2026-12-24T05:45+08:00",
+    "observedAt": "2026-12-24T10:30+08:00",
     "current": {
-      "time": "2026-12-24T05:45",
+      "time": "2026-12-24T10:30",
       "interval": 900,
-      "temperature_2m": 6.3,
-      "relative_humidity_2m": 95,
-      "precipitation": 0,
-      "rain": 0,
-      "weather_code": 3,
-      "cloud_cover": 80,
-      "wind_speed_10m": 7.7,
-      "wind_direction_10m": 327,
-      "wind_gusts_10m": 15.5
+      "temperature_2m": 8.5,
+      "relative_humidity_2m": 91,
+      "precipitation": 0.15,
+      "rain": 0.15,
+      "weather_code": 53,
+      "cloud_cover": 100,
+      "wind_speed_10m": 8.3,
+      "wind_direction_10m": 311,
+      "wind_gusts_10m": 20.2
     },
     "units": {
       "time": "iso8601",
@@ -39,72 +39,71 @@
     },
     "recentPrecipitation": [
       {
-        "time": "2026-12-23T16:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 53
-      },
-      {
-        "time": "2026-12-23T17:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 41
-      },
-      {
-        "time": "2026-12-23T18:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 26
-      },
-      {
-        "time": "2026-12-23T19:00+08:00",
+        "time": "2026-12-23T21:00+08:00",
         "precipitationMm": 0,
         "probabilityPercent": 11
       },
       {
-        "time": "2026-12-23T20:00+08:00",
-        "precipitationMm": 0,
-        "probabilityPercent": 0
+        "time": "2026-12-23T22:00+08:00",
+        "precipitationMm": 0.2,
+        "probabilityPercent": 32
       },
       {
-        "time": "2026-12-23T21:00+08:00",
+        "time": "2026-12-23T23:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 43
+      },
+      {
+        "time": "2026-12-24T00:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 33
+      },
+      {
+        "time": "2026-12-24T01:00+08:00",
+        "precipitationMm": 0,
+        "probabilityPercent": 14
+      },
+      {
+        "time": "2026-12-24T02:00+08:00",
         "precipitationMm": 0,
         "probabilityPercent": 0
       }
     ],
     "rainCore": {
-      "locationName": "上海全市暂无明显降雨核心",
-      "latitude": 31.2304,
-      "longitude": 121.4737,
-      "precipitationRateMmH": 0,
-      "intensity": "无明显降雨",
-      "movementDirection": "无明显移动",
+      "locationName": "上海东南部",
+      "latitude": 30.98,
+      "longitude": 121.76,
+      "precipitationRateMmH": 1.3,
+      "intensity": "小雨",
       "method": "Open-Meteo 九点格点估算；移动方向仅作趋势参考"
     },
     "sourceUrl": "https://open-meteo.com/en/docs"
   },
   "radar": {
-    "id": "RC-202612240550",
+    "id": "RC-202612241030",
     "idNote": "平台按雷达时次生成的监测编号，并非气象部门官方云团命名",
-    "observedAt": "2026-12-23T21:50:00.000Z",
-    "generatedAt": "2026-12-23T21:50:54.000Z",
-    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/a7084bf57c1a/256/{z}/{x}/{y}/2/1_1.png",
+    "observedAt": "2026-12-24T02:30:00.000Z",
+    "generatedAt": "2026-12-24T02:30:27.000Z",
+    "tileUrl": "https://tilecache.rainviewer.com/v2/radar/e5eb38003246/256/{z}/{x}/{y}/2/1_1.png",
     "sourceUrl": "https://www.rainviewer.com/api/weather-maps-api.html",
     "attribution": "Weather radar data by RainViewer"
   },
   "health": {
     "warnings": {
       "ok": true,
-      "updatedAt": "2026-12-23T21:54:56.175Z"
+      "updatedAt": "2026-12-24T02:30:46.321Z"
     },
     "typhoons": {
       "ok": true,
-      "updatedAt": "2026-12-23T21:54:56.053Z"
+      "updatedAt": "2026-12-24T02:30:46.533Z"
     },
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-23T21:54:55.145Z"
+      "updatedAt": "2026-12-24T02:30:45.688Z"
     },
     "radar": {
       "ok": true,
-      "updatedAt": "2026-12-23T21:54:55.456Z"
+      "updatedAt": "2026-12-24T02:30:46.082Z"
     }
   },
   "sources": [
